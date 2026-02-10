@@ -1,0 +1,9 @@
+deyunce - 2025-06-02 13:35:49,447 - log.py:[69] - [INFO] - 测试info日志等级
+deyunce - 2025-06-02 13:35:49,448 - log.py:[70] - [WARNING] - 测试warning日志等级
+deyunce - 2025-06-02 13:35:49,448 - log.py:[71] - [ERROR] - 测试error日志等级
+deyunce - 2025-06-02 13:35:49,448 - log.py:[72] - [CRITICAL] - 测试critical日志等级
+deyunce - 2025-06-02 13:49:25,714 - log.py:[69] - [INFO] - 测试info日志等级
+deyunce - 2025-06-02 13:49:25,714 - log.py:[70] - [WARNING] - 测试warning日志等级
+deyunce - 2025-06-02 13:49:25,714 - log.py:[71] - [ERROR] - 测试error日志等级
+deyunce - 2025-06-02 13:49:25,715 - log.py:[72] - [CRITICAL] - 测试critical日志等级
+root - 2025-06-02 13:57:14,131 - login_page.py:[7] - [CRITICAL] - 这是一个login日志
